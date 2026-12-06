@@ -4,6 +4,8 @@ services:
   - type: web
     name: ai-scam-shield-api
     runtime: node
+    # Gemini rejects requests from some Render regions ("User location is not supported").
+    region: oregon
     rootDir: backend
     plan: free
     buildCommand: npm ci --omit=dev
