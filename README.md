@@ -6,8 +6,7 @@ you clear steps to stay safe. An AI assistant answers questions about scams and 
 saves every conversation under a generated name, and your History keeps every check and answer with
 its date and type.
 
-- **Live app:** https://your-app.vercel.app <!-- replace with your Vercel URL -->
-- **API health:** https://your-api.onrender.com/api/health <!-- replace with your Render URL -->
+- **Live app:** https://ai-scam-shield-nu.vercel.app
 
 | Layer     | Technology                                                                | Hosted on |
 | --------- | ------------------------------------------------------------------------- | --------- |
