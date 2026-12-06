@@ -6,7 +6,7 @@ you clear steps to stay safe. An AI assistant answers questions about scams and 
 saves every conversation under a generated name, and your History keeps every check and answer with
 its date and type.
 
-- **Live app:** https://ai-scam-shield-nu.vercel.app
+- **Live app:** https://ai-scam-shield-nu.vercel.app 
 
 | Layer     | Technology                                                                | Hosted on |
 | --------- | ------------------------------------------------------------------------- | --------- |
